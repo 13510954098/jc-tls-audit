@@ -104,10 +104,12 @@ jobs:
         run: |
           mkdir -p out
           : > out/dns_results.jsonl
-          for d in artifacts/cfscan-*/out/dns_results.jsonl; do
+          for d in artifacts/cfscan-*/dns_results.jsonl; do
             [ -f "$d" ] && cat "$d" >> out/dns_results.jsonl
           done
-          echo "merged lines: $(wc -l < out/dns_results.jsonl)"
+          lines=$(wc -l < out/dns_results.jsonl)
+          echo "merged lines: $lines"
+          [ "$lines" -gt 0 ] || { echo "::error::没有拿到任何分片结果"; exit 1; }
 
       - name: Grade + refine
         run: |
@@ -120,7 +122,7 @@ jobs:
           python3 - <<'PY'
           import json, glob, os, datetime
           shards = {}
-          for f in sorted(glob.glob("artifacts/cfscan-*/out/dns_summary.json")):
+          for f in sorted(glob.glob("artifacts/cfscan-*/dns_summary.json")):
               n = f.split("cfscan-")[1].split("/")[0]
               try:
                   shards[n] = json.load(open(f))
@@ -147,6 +149,7 @@ jobs:
             echo "no changes"
           else
             git commit -m "scan results $(date -u +%F) [skip ci]"
+            git pull --rebase origin main || true
             git push
           fi
 
