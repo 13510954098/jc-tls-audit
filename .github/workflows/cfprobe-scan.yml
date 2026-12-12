@@ -1,0 +1,160 @@
+name: CF Probe Scan
+
+on:
+  workflow_dispatch:
+    inputs:
+      concurrency:
+        description: "每个分片的并发数(8 分片合计 8 倍)"
+        default: "80"
+      limit:
+        description: "只扫列表前 N 个域名,0 表示全量"
+        default: "0"
+  push:
+    paths:
+      - "tools/**"
+      - "requirements.txt"
+      - ".github/workflows/cfprobe-scan.yml"
+  schedule:
+    - cron: "0 18 * * 0"   # 每周一 02:00 (Asia/Shanghai)
+
+permissions:
+  contents: write
+
+concurrency:
+  group: cfprobe-scan
+  cancel-in-progress: true
+
+env:
+  CONC: ${{ inputs.concurrency || '80' }}
+  LIMIT: ${{ inputs.limit || '0' }}
+  SHARDS: 8
+
+jobs:
+  scan:
+    name: scan shard ${{ matrix.shard }}
+    runs-on: ubuntu-latest
+    timeout-minutes: 45
+    strategy:
+      fail-fast: false
+      max-parallel: 8
+      matrix:
+        shard: [0, 1, 2, 3, 4, 5, 6, 7]
+    steps:
+      - uses: actions/checkout@v4
+
+      - uses: actions/setup-python@v5
+        with:
+          python-version: "3.12"
+          cache: pip
+
+      - name: Install deps
+        run: pip install -q -r requirements.txt
+
+      - name: Scan shard ${{ matrix.shard }}
+        run: |
+          python3 tools/scan_fast.py data/top-1m.csv \
+            --shard "${{ matrix.shard }}/$SHARDS" \
+            --limit "$LIMIT" -c "$CONC" --out out
+
+      - name: Grade candidates
+        run: python3 tools/filter_candidates.py out/dns_results.jsonl --out out/candidates.json
+
+      - name: Shard summary
+        if: always()
+        run: |
+          {
+            echo "### shard ${{ matrix.shard }}"
+            echo ""
+            echo '```json'
+            cat out/dns_summary.json 2>/dev/null || echo '{"scanned":0}'
+            echo '```'
+          } >> "$GITHUB_STEP_SUMMARY"
+
+      - uses: actions/upload-artifact@v4
+        if: always()
+        with:
+          name: cfscan-${{ matrix.shard }}
+          path: out/
+          retention-days: 30
+          if-no-files-found: ignore
+
+  merge:
+    name: merge + publish
+    needs: scan
+    if: always() && needs.scan.result != 'cancelled'
+    runs-on: ubuntu-latest
+    timeout-minutes: 20
+    steps:
+      - uses: actions/checkout@v4
+
+      - uses: actions/setup-python@v5
+        with:
+          python-version: "3.12"
+          cache: pip
+
+      - name: Install deps
+        run: pip install -q -r requirements.txt
+
+      - uses: actions/download-artifact@v4
+        with:
+          pattern: cfscan-*
+          path: artifacts
+
+      - name: Merge shards
+        run: |
+          mkdir -p out
+          : > out/dns_results.jsonl
+          for d in artifacts/cfscan-*/out/dns_results.jsonl; do
+            [ -f "$d" ] && cat "$d" >> out/dns_results.jsonl
+          done
+          echo "merged lines: $(wc -l < out/dns_results.jsonl)"
+
+      - name: Grade + refine
+        run: |
+          python3 tools/filter_candidates.py out/dns_results.jsonl --out out/candidates.json
+          python3 tools/refine.py out/candidates.json
+
+      - name: Record summary
+        run: |
+          mkdir -p results
+          python3 - <<'PY'
+          import json, glob, os, datetime
+          shards = {}
+          for f in sorted(glob.glob("artifacts/cfscan-*/out/dns_summary.json")):
+              n = f.split("cfscan-")[1].split("/")[0]
+              try:
+                  shards[n] = json.load(open(f))
+              except Exception:
+                  shards[n] = {"error": "summary unreadable"}
+          total = {}
+          for st in shards.values():
+              for k, v in st.items():
+                  if isinstance(v, int):
+                      total[k] = total.get(k, 0) + v
+          out = {"generated_at": datetime.datetime.now(datetime.timezone.utc).isoformat(timespec="seconds"),
+                 "shards": shards, "total": total}
+          json.dump(out, open("results/summary.json", "w"), ensure_ascii=False, indent=2)
+          print(json.dumps(total, ensure_ascii=False))
+          PY
+          cp out/final_shortlist.txt results/final_shortlist.txt
+
+      - name: Publish results
+        run: |
+          git config user.name "github-actions[bot]"
+          git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
+          git add results
+          if git diff --cached --quiet; then
+            echo "no changes"
+          else
+            git commit -m "scan results $(date -u +%F) [skip ci]"
+            git push
+          fi
+
+      - uses: actions/upload-artifact@v4
+        with:
+          name: cfprobe-candidates
+          path: |
+            out/candidates.json
+            out/final_shortlist.txt
+          retention-days: 30
+          if-no-files-found: ignore

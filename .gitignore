@@ -1,0 +1,5 @@
+out/
+artifacts/
+__pycache__/
+*.pyc
+nsip_cache.json
