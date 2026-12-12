@@ -1,0 +1,77 @@
+{
+  "generated_at": "2026-12-12T12:15:02+00:00",
+  "shards": {
+    "0": {
+      "scanned": 125000,
+      "CF_CUSTOM_NS": 5886,
+      "CF_OFFICIAL_NS": 50054,
+      "OTHER_NS": 65398,
+      "no_ns": 3662,
+      "ERROR": 0
+    },
+    "1": {
+      "scanned": 125000,
+      "CF_CUSTOM_NS": 5886,
+      "CF_OFFICIAL_NS": 49825,
+      "OTHER_NS": 65627,
+      "no_ns": 3662,
+      "ERROR": 0
+    },
+    "2": {
+      "scanned": 125000,
+      "CF_CUSTOM_NS": 6016,
+      "CF_OFFICIAL_NS": 50265,
+      "OTHER_NS": 64961,
+      "no_ns": 3758,
+      "ERROR": 0
+    },
+    "3": {
+      "scanned": 125000,
+      "CF_CUSTOM_NS": 5970,
+      "CF_OFFICIAL_NS": 50078,
+      "OTHER_NS": 65320,
+      "no_ns": 3632,
+      "ERROR": 0
+    },
+    "4": {
+      "scanned": 125000,
+      "CF_CUSTOM_NS": 5947,
+      "CF_OFFICIAL_NS": 50004,
+      "OTHER_NS": 65423,
+      "no_ns": 3626,
+      "ERROR": 0
+    },
+    "5": {
+      "scanned": 125000,
+      "CF_CUSTOM_NS": 5833,
+      "CF_OFFICIAL_NS": 49868,
+      "OTHER_NS": 65691,
+      "no_ns": 3608,
+      "ERROR": 0
+    },
+    "6": {
+      "scanned": 125000,
+      "CF_CUSTOM_NS": 6031,
+      "CF_OFFICIAL_NS": 49916,
+      "OTHER_NS": 65448,
+      "no_ns": 3605,
+      "ERROR": 0
+    },
+    "7": {
+      "scanned": 125000,
+      "CF_CUSTOM_NS": 5911,
+      "CF_OFFICIAL_NS": 49768,
+      "OTHER_NS": 65657,
+      "no_ns": 3664,
+      "ERROR": 0
+    }
+  },
+  "total": {
+    "scanned": 1000000,
+    "CF_CUSTOM_NS": 47480,
+    "CF_OFFICIAL_NS": 399778,
+    "OTHER_NS": 523525,
+    "no_ns": 29217,
+    "ERROR": 0
+  }
+}
