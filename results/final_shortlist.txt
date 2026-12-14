@@ -7,7 +7,6 @@ archive.org
 ashcon.app
 audd.io
 bhssf.org
-bis.org
 bitlaunch.io
 broward.org
 buycraft.net
@@ -53,6 +52,7 @@ himss.org
 hint.app
 hitun.io
 hostinger.io
+iaisweb.org
 icnea.net
 ideasoft.dev
 idnic.net
@@ -80,6 +80,7 @@ myufp.net
 nanog.org
 ndow.org
 necam.net
+neomutt.org
 nfwf.org
 ngage.app
 nimbios.org
@@ -281,7 +282,6 @@ cgx.tv
 chartworks.io
 chase.co.uk
 chase.com
-chase.de
 chasecdn.com
 chatgirl.nl
 chatyou.com
@@ -589,7 +589,6 @@ hrp.org.uk
 hushmail.com
 ibrain.kr
 icac.gob.es
-ictv.ne.jp
 idates.com
 idxnet.co.id
 iec.co.il
@@ -602,7 +601,6 @@ inaem.gob.es
 inap.gob.es
 ine.gob.es
 inet.co.th
-inf0.net
 infakt.pl
 infaktcdn.pl
 infinitecampus.org
@@ -800,9 +798,8 @@ mtnbusiness.net
 mtv.co.uk
 mtv.com
 mtv.com.au
-mtv.it
-mtv.nl
-mtv.pl
+mtv.de
+mtv.fr
 mtvasia.com
 mtvema.com
 mtvhive.com
@@ -833,12 +830,12 @@ neec.ac.jp
 netapp.com
 netrbx.com
 netto.fr
+newegg.ca
 ngkf.com
 nhl.com
 niacg.com
 nicegrup.com
-nick.co.uk
-nick.de
+nick.tv
 nickjr.com
 nimistu.ee
 nine.ch
@@ -902,7 +899,6 @@ pactf.com
 pag.ae
 pandoradigital.io
 paperout.com
-paramount.tech
 parents.com
 paribu.com
 parkview.com
@@ -1027,7 +1023,6 @@ simple.life
 sin.fan
 sine.co
 sip.pe
-sk-net.com
 skens.com
 skk.moe
 skokka.pt
@@ -1042,6 +1037,7 @@ softgarden.io
 solstice.com
 solvup.com
 sos-homophobie.org
+southpark.de
 spamhaus.com
 spdrs.com
 spks.dk
@@ -1119,7 +1115,6 @@ two-cum.com
 tworld.com
 ubmdns.com
 ufpi.com
-uimp.es
 uni5.net
 uniqa.at
 unitil.com
@@ -1240,7 +1235,6 @@ accuristech.com
 achurchnearyou.com
 activatedyou.com
 ad-extremesite.com
-admiralbet.es
 adventistgiving.org
 advisorcompass.com
 aecrimecentral.com
@@ -1290,7 +1284,6 @@ autoglass.com.br
 avaloqsourcing.ch
 avantmoney.ie
 badenertagblatt.ch
-bancoazteca.com.mx
 bancomercantil.com
 bangempire.com
 baycoclerk.com
@@ -1330,6 +1323,7 @@ canadavie.com
 canalcocina.es
 carolinashoe.com
 casinobernie.com
+casinoofgold.com
 casualdating.com
 casuallust.com
 cbs13.com
@@ -1345,7 +1339,6 @@ cdn4dd.com
 cellularsales.com
 centminmod.com
 centralvapors.com
-cervomedia.com
 cflowapps.com
 chabadonline.com
 channel5.com
@@ -1508,6 +1501,7 @@ funciona.gob.es
 funcommunity.com
 game-365.com
 gameassists.co.uk
+gametwist.com
 gedenkzeit.ch
 geekflare.com
 gehirndns.com
@@ -1611,6 +1605,7 @@ johnmuirhealth.com
 jpmacontent.com
 jpmhkwarrants.com
 jpmorganchase.com
+jpmorganfunds.com
 justinboots.com
 justservingfiles.net
 k12.de.us
@@ -1712,7 +1707,6 @@ moveitpro.com
 mshowells.com
 muface.gob.es
 musashino-u.ac.jp
-musictelevision.fi
 muskanclubs.in
 mybrandmall.com
 mycccportal.com
@@ -1794,6 +1788,7 @@ phoneware.zone
 pinnaclecart.com
 pinterest.com
 pizzaexpress.com
+planrombo.com.ar
 platform.net.nz
 pliability.com
 pocketgeek.com
@@ -1827,6 +1822,7 @@ raiffeisen.at
 rapiddirect.com
 realsexclub.com
 realsimple.com
+recruit.co.jp
 reference.com
 regionsapps.com
 reifefrauen.com
@@ -1985,6 +1981,7 @@ truthfinder.com
 tubecityonline.com
 tukioswebpro.com
 ubldigital.com
+ubldirect.com
 ublonline.com
 ucaas.network
 unifiedlayer.com
@@ -2017,7 +2014,6 @@ whatsflirt.com
 wheresweed.com
 whirlpool.com
 whitelabelpayments.cloud
-williams-sonoma.ca
 windowsww.com
 windscribe.com
 wingogogold.com
@@ -2091,7 +2087,6 @@ cheapflights.com.au
 cheapflights.com.my
 cheapflights.com.ph
 cheapflights.com.sg
-city.fuji.shizuoka.jp
 cityofnorthlasvegas.com
 clasespasivas.gob.es
 clearhonestdesign.com
@@ -2110,6 +2105,7 @@ emlakkatilim.com.tr
 essencemediacom.com
 eurekosigorta.com.tr
 euroclearonline.com
+europeanappliances.com
 exclusivasex.com.br
 ezhostingserver.co.uk
 ezhostingserver.com
@@ -2203,7 +2199,6 @@ practicepanther.com
 premiumswiftserver.com
 prestigeflowers.co.uk
 rbinternational.com
-referyourchasecard.com
 regionsmortgage.com
 roadrunnersports.com
 sanskritdictionary.com
@@ -2222,7 +2217,6 @@ solothurnerzeitung.ch
 somposigorta.com.tr
 sonnenstaatland.com
 southparkstudios.co.uk
-southparkstudios.nu
 splendidwebplus.co.uk
 starchapterhost.com
 sunbirdgameassists.co.za
