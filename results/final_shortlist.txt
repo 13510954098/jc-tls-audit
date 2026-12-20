@@ -7,6 +7,7 @@ archive.org
 ashcon.app
 audd.io
 bhssf.org
+bis.org
 bitlaunch.io
 broward.org
 buycraft.net
@@ -52,7 +53,6 @@ himss.org
 hint.app
 hitun.io
 hostinger.io
-iaisweb.org
 icnea.net
 ideasoft.dev
 idnic.net
@@ -61,7 +61,7 @@ imd.org
 is-a.dev
 itccloud.net
 iww.org
-jpmchase.net
+juprowa.net
 kaeis.net
 kronos.net
 ksrelief.org
@@ -119,6 +119,7 @@ tdncss.net
 tedcruz.org
 telemach.net
 theqoo.net
+ukrtel.net
 umich.net
 upstore.net
 uptr.dev
@@ -208,6 +209,7 @@ avinetmail.net
 avis.com.tr
 avoxdata.com
 axerve.com
+aygaz.com.tr
 azdigi.com
 babylonlabs.io
 balipost.com
@@ -274,7 +276,6 @@ caser.es
 catalent.com
 cbsloc.al
 cbslocal.com
-cbsn.ws
 cc.com
 cccis.com
 cccone.com
@@ -282,7 +283,6 @@ cgx.tv
 chartworks.io
 chase.co.uk
 chase.com
-chasecdn.com
 chatgirl.nl
 chatyou.com
 chatzone.com
@@ -296,7 +296,6 @@ clave.gob.es
 clubepag.com
 clutch.com
 cmfyapp.com
-cocci.com
 cocha.com
 collabs.shop
 construct.net
@@ -484,7 +483,6 @@ enjin.com
 enoc.ae
 enoc.com
 enpl.bet
-enrede.gal
 eolo.it
 eqs-news.com
 eqs.com
@@ -499,7 +497,6 @@ etdbw.com
 eticaret.com
 europafm.com
 ew.com
-exact.gg
 fabrick.com
 face.gob.es
 fanball.com
@@ -589,6 +586,7 @@ hrp.org.uk
 hushmail.com
 ibrain.kr
 icac.gob.es
+ictv.ne.jp
 idates.com
 idxnet.co.id
 iec.co.il
@@ -700,6 +698,7 @@ laimz.lv
 lamps.com
 landor.com
 lapublicpress.org
+lasexta.com
 latvijas.tv
 lazurit.com
 lazurit.info
@@ -799,7 +798,7 @@ mtv.co.uk
 mtv.com
 mtv.com.au
 mtv.de
-mtv.fr
+mtv.it
 mtvasia.com
 mtvema.com
 mtvhive.com
@@ -835,8 +834,11 @@ ngkf.com
 nhl.com
 niacg.com
 nicegrup.com
+nick.co.uk
+nick.de
 nick.tv
 nickjr.com
+nict.go.jp
 nimistu.ee
 nine.ch
 niwa.co.nz
@@ -892,13 +894,13 @@ ot.digital
 otago.ac.nz
 otobil.com
 ouroath.com
-ouryahoo.com
 owensboro.org
 ownwell.com
 pactf.com
 pag.ae
 pandoradigital.io
 paperout.com
+paramount.tech
 parents.com
 paribu.com
 parkview.com
@@ -1023,6 +1025,7 @@ simple.life
 sin.fan
 sine.co
 sip.pe
+sk-net.com
 skens.com
 skk.moe
 skokka.pt
@@ -1045,6 +1048,7 @@ sscims.com
 ssga.com
 stadiobet.mx
 standard.com
+stargames.de
 state.de.us
 state.hi.us
 state.ms.us
@@ -1115,6 +1119,7 @@ two-cum.com
 tworld.com
 ubmdns.com
 ufpi.com
+uimp.es
 uni5.net
 uniqa.at
 unitil.com
@@ -1160,6 +1165,7 @@ wbztv.com
 wcbstv.com
 wcco.com
 wclc.com
+webfg.com
 website.com
 wedsites.com
 weeedcat.com
@@ -1284,6 +1290,7 @@ autoglass.com.br
 avaloqsourcing.ch
 avantmoney.ie
 badenertagblatt.ch
+bancoazteca.com.mx
 bancomercantil.com
 bangempire.com
 baycoclerk.com
@@ -1291,7 +1298,6 @@ bazdigital.com
 bcomplete.com
 behringer.com
 bend.k12.or.us
-bestweekever.tv
 bestwestern.com
 beverlyhillsmd.com
 bgcpartners.com
@@ -1323,7 +1329,6 @@ canadavie.com
 canalcocina.es
 carolinashoe.com
 casinobernie.com
-casinoofgold.com
 casualdating.com
 casuallust.com
 cbs13.com
@@ -1411,6 +1416,7 @@ digikey.com.mx
 digikeyassets.com
 digital.gob.es
 digitalbird.gr
+digitallook.com
 directasia.com
 directferries.com
 directferries.de
@@ -1443,7 +1449,6 @@ ebizautos.media
 edenmagnet.com.au
 elcompanies.com
 elections.org.za
-elektra.com.gt
 eliotbylegrand.com
 elliott-turbo.com
 elnuevodia.com
@@ -1501,7 +1506,6 @@ funciona.gob.es
 funcommunity.com
 game-365.com
 gameassists.co.uk
-gametwist.com
 gedenkzeit.ch
 geekflare.com
 gehirndns.com
@@ -1554,6 +1558,7 @@ hostwindsdns.com
 hostycare.com
 hotelscombined.com
 hotelscombined.hk
+hotpoint.co.uk
 hthackney.com
 hushforms.com
 hylamobile.com
@@ -1707,6 +1712,7 @@ moveitpro.com
 mshowells.com
 muface.gob.es
 musashino-u.ac.jp
+musictelevision.fi
 muskanclubs.in
 mybrandmall.com
 mycccportal.com
@@ -1817,12 +1823,12 @@ questarai.com
 questionsanswered.net
 rachaelrayshow.com
 racknation.cr
+radioswisspop.ch
 raiffeisen.al
 raiffeisen.at
 rapiddirect.com
 realsexclub.com
 realsimple.com
-recruit.co.jp
 reference.com
 regionsapps.com
 reifefrauen.com
@@ -1925,6 +1931,7 @@ supersport.hr
 taifex.com.tw
 taifun-cloud.de
 taifun-dns.de
+taifun-software.de
 talent-soft.com
 tasnimnews.com
 tawuniya.com.sa
@@ -1952,6 +1959,7 @@ thoughtco.com
 ticketfairy.com
 tiger21.com
 timacagro.com
+titananova.com
 titfinder.com
 titsforyou.com
 tjiwikimia.co.id
@@ -2012,8 +2020,10 @@ westfalen.com
 whatschat.com
 whatsflirt.com
 wheresweed.com
+whirlpool.co.uk
 whirlpool.com
 whitelabelpayments.cloud
+williams-sonoma.ca
 windowsww.com
 windscribe.com
 wingogogold.com
@@ -2033,6 +2043,7 @@ yedioth.co.il
 yellomedia.co.uk
 yieldstreet.com
 yourgaylover.com
+yusercontent.com
 zenfoliosite.com
 znaturalfoods.com
 zugerzeitung.ch
@@ -2058,7 +2069,6 @@ appenzellerzeitung.ch
 assurantclaims.com.br
 assurantlogistics.com
 austinregionalclinic.com
-autodistribution.fr
 bet365.ca
 bet365.com
 bet365.de
@@ -2087,6 +2097,7 @@ cheapflights.com.au
 cheapflights.com.my
 cheapflights.com.ph
 cheapflights.com.sg
+city.fuji.shizuoka.jp
 cityofnorthlasvegas.com
 clasespasivas.gob.es
 clearhonestdesign.com
@@ -2199,6 +2210,7 @@ practicepanther.com
 premiumswiftserver.com
 prestigeflowers.co.uk
 rbinternational.com
+referyourchasecard.com
 regionsmortgage.com
 roadrunnersports.com
 sanskritdictionary.com
@@ -2212,11 +2224,12 @@ sexpartnercommunity.com
 sextreffencommunity.com
 sgla365.com
 simple-life-app.com
+smartcarerewards.co.uk
 smithsonianchannel.com
 solothurnerzeitung.ch
 somposigorta.com.tr
 sonnenstaatland.com
-southparkstudios.co.uk
+southparkstudios.nu
 splendidwebplus.co.uk
 starchapterhost.com
 sunbirdgameassists.co.za
@@ -2236,6 +2249,7 @@ ultimatepetnutrition.com
 wausaupilotandreview.com
 webhosting4u-dns.com
 websiteservername.com
+williams-sonoma.com
 windstarcruises.com
 wundermanthompson.com
 zofingertagblatt.ch
@@ -2394,6 +2408,7 @@ paloalto.gov
 people.inc
 petra.gov.jo
 poppy.bank
+pppl.gov
 quontic.bank
 rcbbank.bank
 regent.bank
@@ -2421,6 +2436,7 @@ tvcc.edu
 txtgroup.com
 ucb.edu.bo
 ucdavis.edu
+ucnl.edu.mx
 umflint.edu
 uno.bank
 us-cert.gov
@@ -2428,7 +2444,6 @@ usc.edu
 uspto.gov
 utah.edu
 utk.edu
-utp.edu.co
 vantage.bank
 vinu.edu
 vvs.finance
@@ -2454,6 +2469,7 @@ cellcom.co.il
 cfa.vic.gov.au
 cincinnatilibrary.org
 clevelandcc.edu
+codevistainc.com
 coloradosos.gov
 csueastbay.edu
 csuhayward.edu
@@ -2468,6 +2484,7 @@ encircadns.bank
 energysavers.gov
 esolutions.de
 exeterfinance.com
+extragroup.de
 first-online.bank
 firstbusiness.bank
 fullerton.edu
